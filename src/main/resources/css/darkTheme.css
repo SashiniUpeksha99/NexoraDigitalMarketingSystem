@@ -1,0 +1,89 @@
+.login-container{
+    -fx-background-color: #0B1120;
+}
+/* Main Login Panel */
+.login-form-panel {
+    -fx-background-color: #111D35;
+}
+
+/* Headings */
+.login-title {
+    -fx-text-fill: #F8FAFC;
+}
+
+.login-subtitle {
+    -fx-text-fill: #9EADC5;
+}
+
+/* Form Labels */
+.form-label {
+    -fx-text-fill: #CBD5E1;
+    -fx-font-weight: bold;
+}
+
+/* Email and Password Inputs */
+.input-field,
+.form-input {
+    -fx-background-color: #1C2B45;
+    -fx-text-fill: #F8FAFC;
+    -fx-prompt-text-fill: #8494AD;
+    -fx-border-color: #344563;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.input-field:focused,
+.form-input:focused {
+    -fx-border-color: #168BFF;
+}
+
+/* Show Password Button */
+.show-password-button {
+    -fx-background-color: #253753;
+    -fx-text-fill: #E2E8F0;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    /*-fx-font-weight: bold;*/
+}
+
+.show-password-button:hover {
+    -fx-background-color: #344563;
+}
+.show-password-button:pressed {
+    -fx-background-color: #253753;
+}
+
+/* Forgot Password */
+.action-link {
+    -fx-text-fill: #38BDF8;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+}
+
+.action-link:hover {
+    -fx-text-fill: #7DD3FC;
+    -fx-underline: true;
+}
+
+/* Error Label */
+.error-label {
+    -fx-text-fill: #FB7185;
+}
+
+/* Login Button */
+.primary-button {
+    -fx-background-color: #168BFF;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-font-weight: bold;
+
+}
+
+.primary-button:hover {
+    -fx-background-color: #0074E8;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #005FCC;
+}

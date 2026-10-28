@@ -5,6 +5,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
+import javafx.stage.StageStyle;
 
 import java.io.IOException;
 
@@ -20,7 +21,22 @@ public class Nexora extends Application{
     @Override
     public void start(Stage stage) throws Exception {
         scene = new Scene(loadFxml("LogIn"), 1000, 600);
+
+        //Common styles
+        scene.getStylesheets().add(
+                getClass().getResource("/css/base.css").toExternalForm()
+        );
+
+        //Default Light Theme
+        scene.getStylesheets().add(
+                getClass().getResource("/css/lightTheme.css").toExternalForm()
+        );
+
+        stage.setTitle("NEXORA SYSTEM");
         stage.setScene(scene);
+        stage.setResizable(false);
+        stage.initStyle(StageStyle.UNDECORATED);
+
         stage.show();
 
     }

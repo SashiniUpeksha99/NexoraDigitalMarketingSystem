@@ -1,0 +1,7 @@
+.login-container{
+    -fx-preserve-ratio: true;
+}
+
+.root {
+    -fx-font-family: "Segoe UI";
+}

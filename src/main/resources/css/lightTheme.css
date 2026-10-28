@@ -1,0 +1,100 @@
+.login-container{
+    -fx-background-color: #172554;
+}
+.login-form-panel {
+    -fx-background-color: #E7E9ED;
+}
+/*.login-form-panel {*/
+/*    -fx-background-color: #F8FAFC;*/
+/*}*/
+
+/* Headings */
+.login-title {
+    -fx-text-fill: #0F172A;
+}
+
+.login-subtitle {
+    -fx-text-fill: #64748B;
+}
+
+/* Form Labels */
+.form-label {
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+}
+
+/* Email and Password Inputs */
+.input-field,
+.form-input {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #0F172A;
+    -fx-prompt-text-fill: #94A3B8;
+
+    -fx-border-color: #CBD5E1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+
+    -fx-highlight-fill: #2563EB;
+    -fx-highlight-text-fill: #FFFFFF;
+}
+
+.input-field:hover,
+.form-input:hover {
+    -fx-border-color: #94A3B8;
+}
+
+.input-field:focused,
+.form-input:focused {
+    -fx-border-color: #2563EB;
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* Show Password Button */
+.show-password-button {
+    -fx-background-color: #EFF6FF;
+    -fx-text-fill: #2563EB;
+    -fx-border-color: #DBEAFE;
+    /*-fx-font-weight: bold;*/
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.show-password-button:hover {
+    -fx-background-color: #DBEAFE;
+    -fx-text-fill: #1D4ED8;
+}
+
+/* Forgot Password */
+.action-link,
+.forgot-password-link {
+    -fx-text-fill: #2563EB;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+}
+
+.action-link:hover,
+.forgot-password-link:hover {
+    -fx-text-fill: #1D4ED8;
+    -fx-underline: true;
+}
+
+
+/* Login Button */
+.primary-button {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-font-weight: bold;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #1E40AF;
+}
+
+
