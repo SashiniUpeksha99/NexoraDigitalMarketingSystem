@@ -28,15 +28,14 @@ public class Nexora extends Application{
         );
 
         //Default Light Theme
-        scene.getStylesheets().add(
-                getClass().getResource("/css/lightTheme.css").toExternalForm()
-        );
+        //scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
 
-        stage.setTitle("NEXORA SYSTEM");
+        scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+
+        //stage.setTitle("NEXORA SYSTEM");
         stage.setScene(scene);
-        stage.setResizable(false);
+        //stage.setResizable(false);
         stage.initStyle(StageStyle.UNDECORATED);
-
         stage.show();
 
     }

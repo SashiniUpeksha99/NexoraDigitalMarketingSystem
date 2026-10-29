@@ -7,11 +7,11 @@
 }
 
 /* Headings */
-.login-title {
+.form-title {
     -fx-text-fill: #F8FAFC;
 }
 
-.login-subtitle {
+.form-subtitle {
     -fx-text-fill: #9EADC5;
 }
 

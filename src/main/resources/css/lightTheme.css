@@ -9,11 +9,11 @@
 /*}*/
 
 /* Headings */
-.login-title {
+.form-title {
     -fx-text-fill: #0F172A;
 }
 
-.login-subtitle {
+.form-subtitle {
     -fx-text-fill: #64748B;
 }
 
