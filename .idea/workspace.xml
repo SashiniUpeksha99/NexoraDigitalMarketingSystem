@@ -4,27 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c77502d-a1c4-4600-804b-6eb49f908d96" name="Changes" comment="feat: initialize  NEXORA application and login UI&#10;- Create project packages and structure&#10;- Design login screen using FXML&#10;- Add light and dark CSS themes&#10;- Configure database connection&#10;- Set up application initializer&#10;- Verify application launches successfully">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/database/seed.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInFormController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/NewPasswordFormController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ResetFormController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/LogInForm.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/NewPasswordForm.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/ResetForm.fxml" afterDir="false" />
+    <list default="true" id="1c77502d-a1c4-4600-804b-6eb49f908d96" name="Changes" comment="feat: implement authentication forms, theme updates and database setup">
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/AttendanceSource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/AttendanceStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/BillingCycle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/CampaignStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/Decision.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/DesignStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/LeaveStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/PaymentMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/PaymentType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/PayrollStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/Platform.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/Priority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/QuoteStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/ReviewStage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/ServiceCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/SubscriptionStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/TaskStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/enums/UserRole.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/model/User.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/Nexora.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/Nexora.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/css/darkTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/darkTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/css/lightTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/lightTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/view/LogIn.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/LogIn.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/css/darkTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/darkTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/css/lightTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/lightTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/Nexora.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/Nexora.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/controller/LogInController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/controller/LogInController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/view/LogIn.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/view/LogIn.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,6 +40,7 @@
         <option value="CSS File" />
         <option value="FxmlFile" />
         <option value="Class" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
@@ -66,6 +67,9 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="3LF35Tsx1rqwwuk6zEtyQZdyGxu" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -180,7 +184,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793225017521</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="feat: implement authentication forms, theme updates and database setup">
+      <option name="closed" value="true" />
+      <created>1793308857362</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1793308857362</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -201,7 +213,8 @@
     <MESSAGE value="Initial project setup" />
     <MESSAGE value="Set up initial JavaFX login scene" />
     <MESSAGE value="feat: initialize  NEXORA application and login UI&#10;- Create project packages and structure&#10;- Design login screen using FXML&#10;- Add light and dark CSS themes&#10;- Configure database connection&#10;- Set up application initializer&#10;- Verify application launches successfully" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: initialize  NEXORA application and login UI&#10;- Create project packages and structure&#10;- Design login screen using FXML&#10;- Add light and dark CSS themes&#10;- Configure database connection&#10;- Set up application initializer&#10;- Verify application launches successfully" />
+    <MESSAGE value="feat: implement authentication forms, theme updates and database setup" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: implement authentication forms, theme updates and database setup" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/NexoraDigitalMarketingSystem$AppInitializer.ic" NAME="AppInitializer Coverage Results" MODIFIED="1793199891315" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
