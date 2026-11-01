@@ -4,8 +4,11 @@ import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.fxml.Initializable;
+import javafx.scene.Node;
 import javafx.scene.Parent;
+import javafx.scene.Scene;
 import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.net.URL;
@@ -25,4 +28,30 @@ public class LogInFormController implements Initializable {
         Parent form = loader.load();
         logInForm.getChildren().setAll(form);
     }
+
+    @FXML
+    void logInOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DashBoardContainer.fxml"));
+
+        Parent root = loader.load();
+
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+
+        Scene scene = new Scene(root);
+        //Common styles
+        scene.getStylesheets().add(
+                getClass().getResource("/css/base.css").toExternalForm()
+        );
+
+        //Default Light Theme
+        //scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+
+        scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+
+        stage.setScene(scene);
+        stage.setMaximized(true);
+        stage.show();
+
+    }
+
 }

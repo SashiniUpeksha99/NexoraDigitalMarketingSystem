@@ -97,4 +97,76 @@
     -fx-background-color: #1E40AF;
 }
 
+.window-controls-container {
+    -fx-background-color: #FFFFFF;
+}
+
+.window-button .ikonli-font-icon {
+    -fx-icon-color: #334155;
+}
+
+.minimize-button:hover {
+    -fx-background-color: #E2E8F0;
+}
+
+.dashboard-root,
+.dashboard-main,
+.dashboard-content {
+    -fx-background-color: #F8FAFC;
+}
+
+.top-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.top-bar-title,
+.profile-name,
+.date-label {
+    -fx-text-fill: #0F172A;
+}
+
+.profile-role,
+.footer-text {
+    -fx-text-fill: #64748B;
+}
+
+.search-container {
+    -fx-background-color: #F8FAFC;
+    -fx-border-color: #CBD5E1;
+}
+
+.search-container:focused-within {
+    -fx-border-color: #2563EB;
+}
+
+.search-field {
+    -fx-text-fill: #0F172A;
+    -fx-prompt-text-fill: #94A3B8;
+}
+
+.search-icon,
+.top-bar-icon,
+.notification-button .ikonli-font-icon,
+.profile-container > .ikonli-font-icon {
+    -fx-icon-color: #475569;
+}
+
+.notification-button:hover,
+.profile-container:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+.footer {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1 0 0 0;
+}
+
+.dashboard-main .separator .line {
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1 0 0 0;
+}
+
 

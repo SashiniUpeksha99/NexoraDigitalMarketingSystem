@@ -21,6 +21,10 @@ public class Nexora extends Application{
     @Override
     public void start(Stage stage) throws Exception {
         scene = new Scene(loadFxml("LogIn"), 1000, 600);
+        //scene = new Scene(loadFxml("ManagerDashBoardContainer"));
+        //stage.setMaximized(true);
+
+
 
         //Common styles
         scene.getStylesheets().add(
@@ -28,9 +32,9 @@ public class Nexora extends Application{
         );
 
         //Default Light Theme
-        scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+        //scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
 
-        //scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
 
         //stage.setTitle("NEXORA SYSTEM");
         stage.setScene(scene);

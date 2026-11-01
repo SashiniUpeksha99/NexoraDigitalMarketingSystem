@@ -92,7 +92,7 @@
          </VBox.margin>
       </HBox>
       <Label styleClass="error-label" wrapText="true" />
-      <Button maxWidth="Infinity" prefHeight="39.0" prefWidth="340.0" styleClass="primary-button" text="Log in">
+      <Button maxWidth="Infinity" onAction="#logInOnAction" prefHeight="39.0" prefWidth="340.0" styleClass="primary-button" text="Log in">
          <VBox.margin>
             <Insets bottom="120.0" top="-20.0" />
          </VBox.margin>
