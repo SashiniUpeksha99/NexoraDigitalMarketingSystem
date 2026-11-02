@@ -236,7 +236,7 @@
                      <children>
                         <HBox alignment="CENTER_LEFT" prefHeight="44.0" prefWidth="1088.0" styleClass="top-bar" StackPane.alignment="CENTER_RIGHT">
                            <children>
-                              <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="37.0" prefWidth="227.0" styleClass="top-bar-title" text="Manager workspace" />
+                              <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="37.0" prefWidth="227.0" styleClass="top-bar-title" text="Manager Workspace" />
                               <Region prefHeight="54.0" prefWidth="91.0" />
                               <HBox fx:id="searchContainer" alignment="CENTER_LEFT" fillHeight="false" prefHeight="54.0" prefWidth="348.0" styleClass="search-container" HBox.hgrow="ALWAYS">
                                  <children>

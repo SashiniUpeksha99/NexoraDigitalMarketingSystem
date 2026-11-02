@@ -44,9 +44,9 @@ public class LogInFormController implements Initializable {
         );
 
         //Default Light Theme
-        //scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
 
-        scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+        //scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
 
         stage.setScene(scene);
         stage.setMaximized(true);

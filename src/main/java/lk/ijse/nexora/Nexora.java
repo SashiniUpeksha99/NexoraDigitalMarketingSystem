@@ -32,9 +32,9 @@ public class Nexora extends Application{
         );
 
         //Default Light Theme
-        scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+        //scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
 
-        //scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
 
         //stage.setTitle("NEXORA SYSTEM");
         stage.setScene(scene);
