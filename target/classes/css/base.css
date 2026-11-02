@@ -156,22 +156,36 @@
 }
 
 .search-container {
-    -fx-alignment: CENTER_LEFT;
-    -fx-spacing: 8;
-    -fx-padding: 0 12;
     -fx-background-radius: 9;
     -fx-border-radius: 9;
     -fx-border-width: 1;
-    -fx-pref-height: 39;
+    -fx-padding: 0 12;
 }
 
 .search-field {
     -fx-background-color: transparent;
-    -fx-background-insets: 0;
     -fx-border-color: transparent;
-    -fx-padding: 0 4;
-    -fx-font-size: 12px;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
 }
+
+/*.search-container {*/
+/*    -fx-alignment: CENTER_LEFT;*/
+/*    -fx-spacing: 8;*/
+/*    -fx-padding: 0 12;*/
+/*    -fx-background-radius: 9;*/
+/*    -fx-border-radius: 9;*/
+/*    -fx-border-width: 1;*/
+/*    -fx-pref-height: 39;*/
+/*}*/
+
+/*.search-field {*/
+/*    -fx-background-color: transparent;*/
+/*    -fx-background-insets: 0;*/
+/*    -fx-border-color: transparent;*/
+/*    -fx-padding: 0 4;*/
+/*    -fx-font-size: 12px;*/
+/*}*/
 
 .search-icon {
     -fx-icon-size: 16;

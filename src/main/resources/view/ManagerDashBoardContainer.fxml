@@ -17,12 +17,11 @@
 <?import javafx.scene.text.Font?>
 <?import org.kordamp.ikonli.javafx.FontIcon?>
 
-
 <StackPane alignment="CENTER_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="975.0" prefWidth="1485.0" styleClass="dashboard-root" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ManagerDashBoardContainerController">
    <children>
       <HBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="951.0" prefWidth="1419.0">
          <children>
-            <VBox fx:id="dashBoardSlideBarContainerManager" alignment="CENTER_LEFT" prefHeight="951.0" prefWidth="398.0" style="-fx-background-color: #172554;">
+            <VBox alignment="CENTER_LEFT" prefHeight="951.0" prefWidth="398.0" style="-fx-background-color: #172554;">
                <children>
                   <ImageView fitHeight="90.0" fitWidth="363.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true" VBox.vgrow="NEVER">
                      <image>
@@ -35,7 +34,7 @@
                         <Insets top="10.0" />
                      </VBox.margin>
                   </ImageView>
-                  <Label fx:id="agencyWorkspacelbl" alignment="CENTER" prefHeight="27.0" prefWidth="182.0" styleClass="agency-workspace-label" text="AGENCY WORKSPACE" textFill="WHITE" VBox.vgrow="NEVER">
+                  <Label alignment="CENTER" prefHeight="27.0" prefWidth="182.0" styleClass="agency-workspace-label" text="AGENCY WORKSPACE" textFill="WHITE" VBox.vgrow="NEVER">
                      <VBox.margin>
                         <Insets bottom="20.0" left="70.0" top="-20.0" />
                      </VBox.margin>
@@ -231,7 +230,7 @@
                   </Button>
                </children>
             </VBox>
-            <VBox fx:id="DashboardOverviewManager" prefHeight="951.0" prefWidth="1088.0" styleClass="dashboard-main" HBox.hgrow="ALWAYS">
+            <VBox prefHeight="951.0" prefWidth="1088.0" styleClass="dashboard-main" HBox.hgrow="ALWAYS">
                <children>
                   <StackPane maxWidth="1.7976931348623157E308" prefHeight="0.0" prefWidth="1088.0" VBox.vgrow="ALWAYS">
                      <children>
@@ -239,7 +238,7 @@
                            <children>
                               <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="37.0" prefWidth="227.0" styleClass="top-bar-title" text="Manager workspace" />
                               <Region prefHeight="54.0" prefWidth="91.0" />
-                              <HBox alignment="CENTER" fillHeight="false" prefHeight="54.0" prefWidth="348.0" styleClass="search-container" HBox.hgrow="ALWAYS">
+                              <HBox fx:id="searchContainer" alignment="CENTER_LEFT" fillHeight="false" prefHeight="54.0" prefWidth="348.0" styleClass="search-container" HBox.hgrow="ALWAYS">
                                  <children>
                                     <FontIcon iconLiteral="fas-search" iconSize="16" styleClass="search-icon" wrappingWidth="26.0">
                                        <HBox.margin>
@@ -249,7 +248,7 @@
                                           <Cursor fx:constant="HAND" />
                                        </cursor>
                                     </FontIcon>
-                                    <TextField prefHeight="39.0" prefWidth="254.0" promptText="Search Clients, Campaigns, Tasks.." styleClass="search-field">
+                                    <TextField fx:id="txtGlobalSearch" prefHeight="39.0" prefWidth="311.0" promptText="Search Clients, Campaigns, Tasks.." styleClass="search-field" HBox.hgrow="ALWAYS">
                                        <cursor>
                                           <Cursor fx:constant="HAND" />
                                        </cursor>
@@ -259,7 +258,7 @@
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
                               </HBox>
-                              <Label alignment="CENTER" prefHeight="28.0" prefWidth="160.0" styleClass="date-label" text="27 SEP 2026" textAlignment="CENTER">
+                              <Label fx:id="lblDate" alignment="CENTER" prefHeight="28.0" prefWidth="160.0" styleClass="date-label" text="27 SEP 2026" textAlignment="CENTER">
                                  <font>
                                     <Font name="System Bold" size="19.0" />
                                  </font>

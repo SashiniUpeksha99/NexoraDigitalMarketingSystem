@@ -126,14 +126,28 @@
     -fx-border-color: #334155;
 }
 
-.search-container:focused-within {
-    -fx-border-color: #38BDF8;
+.search-container:hover {
+    -fx-border-color: #60A5FA;
 }
 
-.search-field {
-    -fx-text-fill: #F8FAFC;
-    -fx-prompt-text-fill: #94A3B8;
+.search-container.focused-search {
+    -fx-border-color: #38BDF8;
+    -fx-border-width: 2;
 }
+
+/*.search-container {*/
+/*    -fx-background-color: #1E293B;*/
+/*    -fx-border-color: #334155;*/
+/*}*/
+
+/*.search-container:focused-within {*/
+/*    -fx-border-color: #38BDF8;*/
+/*}*/
+
+/*.search-field {*/
+/*    -fx-text-fill: #F8FAFC;*/
+/*    -fx-prompt-text-fill: #94A3B8;*/
+/*}*/
 
 .search-icon,
 .top-bar-icon,

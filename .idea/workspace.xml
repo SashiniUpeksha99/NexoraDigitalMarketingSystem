@@ -4,25 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c77502d-a1c4-4600-804b-6eb49f908d96" name="Changes" comment="feat: Add Client, Employee and User models">
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/DashBoardContainerController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ManagerDashBoardContainerController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/DashBoardContainer.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/ManagerDashBoardContainer.fxml" afterDir="false" />
+    <list default="true" id="1c77502d-a1c4-4600-804b-6eb49f908d96" name="Changes" comment="implement dashboard UI, themes and login navigation">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/Nexora.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/Nexora.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInFormController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInFormController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ManagerDashBoardContainerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ManagerDashBoardContainerController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/css/base.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/base.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/css/darkTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/darkTheme.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/css/lightTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/lightTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/view/LogInForm.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/LogInForm.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/view/ManagerDashBoardContainer.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/ManagerDashBoardContainer.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/css/base.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/base.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/css/darkTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/darkTheme.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/css/lightTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/lightTheme.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/Nexora.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/Nexora.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/controller/LogInFormController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/controller/LogInFormController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/view/LogInForm.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/view/LogInForm.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -206,7 +199,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793495995414</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="implement dashboard UI, themes and login navigation">
+      <option name="closed" value="true" />
+      <created>1793561231798</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1793561231798</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -230,7 +231,8 @@
     <MESSAGE value="feat: implement authentication forms, theme updates and database setup" />
     <MESSAGE value="feat: Add required enum classes for the system" />
     <MESSAGE value="feat: Add Client, Employee and User models" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Add Client, Employee and User models" />
+    <MESSAGE value="implement dashboard UI, themes and login navigation" />
+    <option name="LAST_COMMIT_MESSAGE" value="implement dashboard UI, themes and login navigation" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/NexoraDigitalMarketingSystem$AppInitializer.ic" NAME="AppInitializer Coverage Results" MODIFIED="1793199891315" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
