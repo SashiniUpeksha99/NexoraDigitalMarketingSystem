@@ -172,4 +172,126 @@
     -fx-border-width: 1 0 0 0;
 }
 
+/*User Accounts*/
+.user-accounts-root {
+    -fx-background-color: #0f172a;
+}
+
+.page-title {
+    -fx-text-fill: #f8fafc;
+}
+
+.page-subtitle {
+    -fx-text-fill: #94a3b8;
+}
+
+.primary-button-user {
+    -fx-background-color: #3b82f6;
+}
+
+.primary-button-user:hover {
+    -fx-background-color: #2563eb;
+}
+
+.account-tabs {
+    -fx-border-color: transparent transparent #334155 transparent;
+}
+
+.account-tabs .tab .tab-label {
+    -fx-text-fill: #94a3b8;
+}
+
+.account-tabs .tab:selected {
+    -fx-border-color: transparent transparent #60a5fa transparent;
+}
+
+.account-tabs .tab:selected .tab-label {
+    -fx-text-fill: #60a5fa;
+    -fx-font-weight: bold;
+}
+
+.content-card {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+}
+
+.field-label {
+    -fx-text-fill: #cbd5e1;
+}
+
+.search-field-user,
+.filter-combo {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #475569;
+    -fx-text-fill: #f1f5f9;
+}
+
+.search-field-user .text,
+.filter-combo .list-cell {
+    -fx-fill: #f1f5f9;
+    -fx-text-fill: #f1f5f9;
+}
+
+.search-field-user:focused,
+.filter-combo:focused {
+    -fx-border-color: #60a5fa;
+}
+
+.secondary-button {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #475569;
+    -fx-text-fill: #e2e8f0;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #334155;
+}
+
+.accounts-table {
+    -fx-background-color: #1e293b;
+}
+
+.accounts-table .column-header-background {
+    -fx-background-color: #263449;
+}
+
+.accounts-table .column-header {
+    -fx-background-color: transparent;
+}
+
+.accounts-table .column-header .label {
+    -fx-text-fill: #94a3b8;
+}
+
+.accounts-table .table-row-cell {
+    -fx-background-color: #1e293b;
+    -fx-border-color: transparent transparent #334155 transparent;
+}
+
+.accounts-table .table-row-cell:hover {
+    -fx-background-color: #263449;
+}
+
+.accounts-table .table-row-cell:selected {
+    -fx-background-color: #1d3557;
+}
+
+.accounts-table .table-cell {
+    -fx-text-fill: #e2e8f0;
+}
+
+.record-count {
+    -fx-text-fill: #94a3b8;
+}
+
+.pagination-button {
+    -fx-background-color: #334155;
+    -fx-text-fill: #cbd5e1;
+}
+
+.pagination-button:hover {
+    -fx-background-color: #475569;
+}
+
+
 

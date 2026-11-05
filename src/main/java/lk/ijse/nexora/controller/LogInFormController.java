@@ -34,24 +34,18 @@ public class LogInFormController implements Initializable {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DashBoardContainer.fxml"));
 
         Parent root = loader.load();
-
         Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
-
         Scene scene = new Scene(root);
-        //Common styles
-        scene.getStylesheets().add(
-                getClass().getResource("/css/base.css").toExternalForm()
-        );
 
+        //Common styles
+        scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
         //Default Light Theme
         scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
-
         //scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
 
+        stage.setMaximized(false);   // safe side ekata
         stage.setScene(scene);
-        stage.setMaximized(true);
         stage.show();
-
+        stage.setMaximized(true);
     }
-
 }

@@ -41,7 +41,7 @@ public class DashBoardContainerController implements Initializable {
     public void initialize(URL location, ResourceBundle resources) {
 
         //FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ManagerDashBoardContainer.fxml"));
-        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/EmployeeDashBoardContainer.fxml"));
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/AdminDashBoardContainer.fxml"));
 
         Parent form = null;
         try {
