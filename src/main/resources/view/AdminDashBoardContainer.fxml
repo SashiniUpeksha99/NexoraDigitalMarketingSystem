@@ -55,7 +55,7 @@
                                     <FontIcon iconLiteral="fas-tachometer-alt" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Clients">
+                              <Button fx:id="btnClientsPage" mnemonicParsing="false" onAction="#clientsContainerOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Clients">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>

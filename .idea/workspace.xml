@@ -4,33 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c77502d-a1c4-4600-804b-6eb49f908d96" name="Changes" comment="feat: implement dashboard UIs for Admin, Client, and Employee users">
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/AddUserFormController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/DeleteUserPopUpController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/EditUserFormController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/UserAccountsContainerController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/UserDetailsOverviewController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ViewRecordHistoryController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/AddUserForm.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/DeleteUserPopUp.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/EditUserForm.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/UserAccountsContainer.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/UserDetailsOverview.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/view/ViewRecordHistory.fxml" afterDir="false" />
+    <list default="true" id="1c77502d-a1c4-4600-804b-6eb49f908d96" name="Changes" comment="feat: add user management forms, dashboard, themes, and record history">
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/AddClientFormController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ClientAccountsContainerController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ClientDetailsOverviewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ClientViewRecordHistoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/DeleteClientPopUpController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/EditClientFormController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/AddClientForm.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/ClientAccountsContainer.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/ClientDetailsOverview.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/ClientViewRecordHistory.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/DeleteClientPopUp.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/EditClientForm.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/Nexora.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/Nexora.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/AdminDashBoardContainerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/AdminDashBoardContainerController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/DashBoardContainerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/DashBoardContainerController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInFormController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/LogInFormController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/css/base.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/base.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/css/darkTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/darkTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/css/lightTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/lightTheme.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/EditUserFormController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/EditUserFormController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/UserDetailsOverviewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/UserDetailsOverviewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/ViewRecordHistoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/lk/ijse/nexora/controller/UserViewRecordHistoryController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/view/AdminDashBoardContainer.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/AdminDashBoardContainer.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/css/base.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/base.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/css/darkTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/darkTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/css/lightTheme.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/css/lightTheme.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/Nexora.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/Nexora.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/controller/LogInFormController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/lk/ijse/nexora/controller/LogInFormController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/view/DeleteUserPopUp.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/DeleteUserPopUp.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/view/EditUserForm.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/EditUserForm.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/view/ViewRecordHistory.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/view/UserViewRecordHistory.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -238,7 +233,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793641502625</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="feat: add user management forms, dashboard, themes, and record history">
+      <option name="closed" value="true" />
+      <created>1793919545223</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1793919545223</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -265,7 +268,8 @@
     <MESSAGE value="implement dashboard UI, themes and login navigation" />
     <MESSAGE value="feat: Add dynamic date to dashboard" />
     <MESSAGE value="feat: implement dashboard UIs for Admin, Client, and Employee users" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: implement dashboard UIs for Admin, Client, and Employee users" />
+    <MESSAGE value="feat: add user management forms, dashboard, themes, and record history" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add user management forms, dashboard, themes, and record history" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/NexoraDigitalMarketingSystem$AppInitializer.ic" NAME="AppInitializer Coverage Results" MODIFIED="1793199891315" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">

@@ -29,13 +29,8 @@ public class UserDetailsOverviewController implements Initializable {
 
     @FXML
     void viewUserHistoryOnAction(ActionEvent event) throws IOException {
-        //Parent root = FXMLLoader.load(getClass().getResource("/view/AddUserForm.fxml"));
-        Parent root = FXMLLoader.load(getClass().getResource("/view/ViewRecordHistory.fxml"));
-
-        // Get existing dashboard container
+        Parent root = FXMLLoader.load(getClass().getResource("/view/UserViewRecordHistory.fxml"));
         StackPane container = (StackPane) btnViewUserHistory.getScene().lookup("#AdminDashBoardLoder");
-
-        // Replace User Accounts with Add User
         container.getChildren().setAll(root);
     }
 

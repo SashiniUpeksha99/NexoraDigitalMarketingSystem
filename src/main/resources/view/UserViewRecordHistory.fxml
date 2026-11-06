@@ -9,8 +9,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="504.0" prefWidth="768.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ViewRecordHistoryController">
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="504.0" prefWidth="768.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.UserViewRecordHistoryController">
    <children>
       <VBox prefHeight="200.0" prefWidth="100.0">
          <children>
@@ -34,7 +33,7 @@
                         <StackPane prefHeight="369.0" prefWidth="668.0" VBox.vgrow="ALWAYS" />
                         <HBox alignment="CENTER_LEFT" fillHeight="false" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" styleClass="table-footer" VBox.vgrow="ALWAYS">
                            <children>
-                              <Button fx:id="btnPrevious" alignment="CENTER" contentDisplay="CENTER" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Back" HBox.hgrow="ALWAYS">
+                              <Button fx:id="btnBack" alignment="CENTER" contentDisplay="CENTER" onAction="#backOnAction" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Back" HBox.hgrow="ALWAYS">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>

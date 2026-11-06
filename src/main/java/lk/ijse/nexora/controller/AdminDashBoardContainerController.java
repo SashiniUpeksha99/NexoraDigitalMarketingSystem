@@ -87,5 +87,12 @@ public class AdminDashBoardContainerController implements Initializable {
 //        // Replace User Accounts with Add User
 //        container.getChildren().setAll(root);
     }
+
+    @FXML
+    void clientsContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ClientAccountsContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
 }
 
