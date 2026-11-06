@@ -102,7 +102,7 @@
                     <TableColumn fx:id="colStaffPreset" maxWidth="1.7976931348623157E308" prefWidth="150.0" text="Staff Preset" />
                     <TableColumn fx:id="colLastActive" maxWidth="1.7976931348623157E308" prefWidth="150.0" text="Last Active" />
                     <TableColumn fx:id="colStatus" maxWidth="1.7976931348623157E308" prefWidth="120.0" text="Status" />
-                    <TableColumn fx:id="colActions" maxWidth="1.7976931348623157E308" prefWidth="178.0" text="Actions" />
+                    <TableColumn fx:id="colActions" maxWidth="1.7976931348623157E308" minWidth="240.0" prefWidth="240.0" text="Actions" />
                 </columns>
                 <placeholder>
                     <Label text="No user accounts found." />
