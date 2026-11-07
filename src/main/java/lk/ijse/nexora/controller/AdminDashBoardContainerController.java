@@ -38,6 +38,9 @@ public class AdminDashBoardContainerController implements Initializable {
     @FXML
     private Button btnUserAction;
 
+    @FXML
+    private Button btnSettings;
+
     @Override
     public void initialize(URL location, ResourceBundle resources) {
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd MMM yyyy");
@@ -77,20 +80,18 @@ public class AdminDashBoardContainerController implements Initializable {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/UserAccountsContainer.fxml"));
         Parent form = loader.load();
         AdminDashBoardLoder.getChildren().setAll(form);
-
-//        //Parent root = FXMLLoader.load(getClass().getResource("/view/AddUserForm.fxml"));
-//        Parent root = FXMLLoader.load(getClass().getResource("/view/UserAccountsContainer.fxml"));
-//
-//        // Get existing dashboard container
-//        StackPane container = (StackPane) btnUserAction.getScene().lookup("#AdminDashBoardLoder");
-//
-//        // Replace User Accounts with Add User
-//        container.getChildren().setAll(root);
     }
 
     @FXML
     void clientsContainerOnAction(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ClientAccountsContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
+    void settingsContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/SettingsContainer.fxml"));
         Parent form = loader.load();
         AdminDashBoardLoder.getChildren().setAll(form);
     }
