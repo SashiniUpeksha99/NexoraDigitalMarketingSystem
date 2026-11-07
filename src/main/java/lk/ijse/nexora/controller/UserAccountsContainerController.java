@@ -182,19 +182,22 @@ public class UserAccountsContainerController implements Initializable {
 
                     try {
                         root = loader.load();
-
                     } catch (IOException e) {
                         throw new RuntimeException(e);
                     }
+
                     Stage stage = new Stage();
-                    stage.setScene(new Scene(root));
+                    Scene scene = new Scene(root);
+                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+                    // scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
 
+                    stage.setScene(scene);
+                    stage.setTitle("Export / Print");
                     //stage.initStyle(StageStyle.UNDECORATED);
-
                     stage.initModality(Modality.APPLICATION_MODAL);
                     stage.setResizable(false);
                     stage.showAndWait();
-
                 });
             }
 

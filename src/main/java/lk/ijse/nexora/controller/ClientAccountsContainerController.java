@@ -212,24 +212,31 @@ public class ClientAccountsContainerController implements Initializable {
                 });
 
                 btnDelete.setOnAction(event -> {
-                    Client client = getTableView().getItems().get(getIndex());
-
+                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DeleteClientPopUp.fxml"));
                     Parent root = null;
 
                     try {
-                        root = FXMLLoader.load(getClass().getResource("/view/DeleteClientPopUp.fxml"));
-
+                        root = loader.load();
                     } catch (IOException e) {
                         throw new RuntimeException(e);
                     }
-                    Stage stage = new Stage();
-                    stage.setScene(new Scene(root));
 
+                    Stage stage = new Stage();
+                    Scene scene = new Scene(root);
+
+                    // Base CSS
+                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+                    // Default Light Theme
+                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+                    // Dark Theme (when needed)
+                    // scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+
+                    stage.setScene(scene);
+                    stage.setTitle("Export / Print");
                     //stage.initStyle(StageStyle.UNDECORATED);
                     stage.initModality(Modality.APPLICATION_MODAL);
                     stage.setResizable(false);
                     stage.showAndWait();
-
                 });
             }
 

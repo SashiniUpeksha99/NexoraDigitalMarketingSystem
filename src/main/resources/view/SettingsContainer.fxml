@@ -915,6 +915,9 @@
                 <cursor>
                     <Cursor fx:constant="HAND" />
                 </cursor>
+            <BorderPane.margin>
+               <Insets left="10.0" />
+            </BorderPane.margin>
 
             </TabPane>
         </center>

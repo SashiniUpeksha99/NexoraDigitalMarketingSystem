@@ -13,6 +13,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.StackPane;
 import javafx.stage.Stage;
+
 import java.io.IOException;
 import java.net.URL;
 import java.time.LocalDate;
@@ -58,6 +59,34 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
+    void userAccessOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/UserAccountsContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
+    void clientsContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ClientAccountsContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
+    void auditTrailContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/AuditTrail.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
+    void settingsContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/SettingsContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
     void adminLogOutOnAction(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/LogIn.fxml"));
 
@@ -73,27 +102,6 @@ public class AdminDashBoardContainerController implements Initializable {
         stage.sizeToScene();         // login scene eke size ekata
         stage.centerOnScreen();      // screen eke mediyata
         stage.show();
-    }
-
-    @FXML
-    void userAccessOnAction(ActionEvent event) throws IOException {
-        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/UserAccountsContainer.fxml"));
-        Parent form = loader.load();
-        AdminDashBoardLoder.getChildren().setAll(form);
-    }
-
-    @FXML
-    void clientsContainerOnAction(ActionEvent event) throws IOException {
-        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ClientAccountsContainer.fxml"));
-        Parent form = loader.load();
-        AdminDashBoardLoder.getChildren().setAll(form);
-    }
-
-    @FXML
-    void settingsContainerOnAction(ActionEvent event) throws IOException {
-        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/SettingsContainer.fxml"));
-        Parent form = loader.load();
-        AdminDashBoardLoder.getChildren().setAll(form);
     }
 }
 

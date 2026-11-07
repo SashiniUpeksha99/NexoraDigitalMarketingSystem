@@ -199,7 +199,7 @@
                                     <FontIcon iconLiteral="fas-user-shield" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Audit Trail">
+                              <Button mnemonicParsing="false" onAction="#auditTrailContainerOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Audit Trail">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
