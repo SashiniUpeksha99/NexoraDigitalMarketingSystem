@@ -73,6 +73,20 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
+    void NotificationContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/NotificationContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
+    void aiAssistantContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/AiAssistant.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
     void auditTrailContainerOnAction(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/AuditTrail.fxml"));
         Parent form = loader.load();

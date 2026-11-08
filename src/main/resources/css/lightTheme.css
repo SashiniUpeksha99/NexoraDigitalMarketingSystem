@@ -311,3 +311,21 @@
     -fx-border-color: #2864e8;
 }
 
+/* notification centre */
+.notif-tabs {
+    -fx-border-color: transparent transparent #e2e8f0 transparent;
+}
+
+.notif-tab {
+    -fx-text-fill: #64748b;
+}
+
+.notif-tab-active {
+    -fx-text-fill: #2563eb;
+    -fx-border-color: transparent transparent #2563eb transparent;
+}
+
+.unread-dot {
+    -fx-background-color: #2563eb;
+}
+

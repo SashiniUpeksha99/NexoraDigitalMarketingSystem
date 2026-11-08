@@ -175,7 +175,7 @@
                                     <FontIcon iconLiteral="fas-file-alt" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Notifications">
+                              <Button mnemonicParsing="false" onAction="#NotificationContainerOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Notifications">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -183,7 +183,7 @@
                                     <FontIcon iconLiteral="far-bell" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="AI Assistant">
+                              <Button mnemonicParsing="false" onAction="#aiAssistantContainerOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="AI Assistant">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
