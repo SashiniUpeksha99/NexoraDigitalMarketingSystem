@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="458.0" prefWidth="904.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EmployeeContainerController">
+    <BorderPane maxHeight="1.7976931348623157E308" styleClass="user-accounts-root">
+        <top>
+            <VBox maxHeight="1.7976931348623157E308" spacing="12" styleClass="page-header">
+                <HBox alignment="CENTER_LEFT" spacing="12">
+                    <VBox spacing="4" HBox.hgrow="ALWAYS">
+                        <Label styleClass="page-title" text="Employees" />
+                        <Label styleClass="page-subtitle" text="Search, review and maintain employees with a traceable history." wrapText="true" />
+                    </VBox>
+                </HBox>
+            <TabPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="823.0" prefWidth="904.0" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+              <tabs>
+                <Tab text=" Employees ">
+                     <content>
+                        <StackPane prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                                 <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="0" styleClass="content-card">
+                                      <HBox alignment="CENTER_RIGHT" spacing="10">
+                                          <Button fx:id="btnAdd" onAction="#addEmployeeOnAction" styleClass="primary-button-user" text="+ Add Employee">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </Button>
+                                      </HBox>
+                                     <HBox alignment="BOTTOM_LEFT" spacing="16" styleClass="filter-row">
+                                         <VBox spacing="7.0" HBox.hgrow="ALWAYS">
+                                             <Label styleClass="field-label" text="Search Employees" />
+                                             <TextField fx:id="txtSearch" maxWidth="1.7976931348623157E308" prefHeight="45.0" promptText="Search by ID, name or reference" styleClass="search-field-user">
+                                          <cursor>
+                                             <Cursor fx:constant="HAND" />
+                                          </cursor>
+                                       </TextField>
+                                         </VBox>
+                                         <VBox spacing="7" HBox.hgrow="ALWAYS">
+                                             <Label styleClass="field-label" text="Status" />
+                                             <ComboBox fx:id="cmbStatus" maxWidth="1.7976931348623157E308" prefWidth="180" promptText="All Statuses" styleClass="filter-combo">
+                                                 <items>
+                                                     <FXCollections fx:factory="observableArrayList">
+                                                         <String fx:value="All statuses" />
+                                                         <String fx:value="Active" />
+                                                         <String fx:value="Inactive" />
+                                                         <String fx:value="On leave" />
+                                                     </FXCollections>
+                                                 </items>
+                                          <cursor>
+                                             <Cursor fx:constant="HAND" />
+                                          </cursor>
+                                             </ComboBox>
+                                         </VBox>
+                                         <VBox spacing="7" HBox.hgrow="ALWAYS">
+                                             <Label styleClass="field-label" text="Date / Category" />
+                                             <ComboBox fx:id="cmbDateCategory" maxWidth="1.7976931348623157E308" prefWidth="180" promptText="All Records" styleClass="filter-combo">
+                                          <cursor>
+                                             <Cursor fx:constant="HAND" />
+                                          </cursor>
+                                       </ComboBox>
+                                         </VBox>
+                                         <VBox spacing="7.0">
+                                             <Label styleClass="field-label" text=" " />
+                                             <Button fx:id="btnFilters" onAction="#filtersOnAction" prefHeight="45.0" styleClass="secondary-button" text="Filters">
+                                                 <graphic>
+                                                     <FontIcon iconLiteral="fas-filter" iconSize="14" />
+                                                 </graphic>
+                                          <cursor>
+                                             <Cursor fx:constant="HAND" />
+                                          </cursor>
+                                             </Button>
+                                         </VBox>
+                                         <VBox spacing="7.0">
+                                             <Label styleClass="field-label" text=" " />
+                                             <Button fx:id="btnExport" onAction="#exportOnAction" prefHeight="45.0" styleClass="secondary-button" text="Export">
+                                                 <graphic>
+                                                     <FontIcon iconLiteral="fas-file-export" iconSize="14" />
+                                                 </graphic>
+                                          <cursor>
+                                             <Cursor fx:constant="HAND" />
+                                          </cursor>
+                                             </Button>
+                                         </VBox>
+                                     </HBox>
+                                     <TableView fx:id="tblEmployees" minHeight="260" prefHeight="260" styleClass="accounts-table" VBox.vgrow="ALWAYS">
+                                         <columns>
+                                             <TableColumn fx:id="colEmployeesId" prefWidth="76.0" text="ID" />
+                                             <TableColumn fx:id="colEmployeesName" prefWidth="125.0" text="Full Name" />
+                                             <TableColumn fx:id="colEmployeesDepartment" prefWidth="143.0" text="Department" />
+                                             <TableColumn fx:id="colEmployeesDesignation" prefWidth="218.0" text="Designation" />
+                                             <TableColumn fx:id="colEmployeesHired" prefWidth="111.0" text="Hire Date" />
+                                             <TableColumn fx:id="colEmployeesStatus" prefWidth="112.0" text="Status" />
+                                             <TableColumn fx:id="colEmployeesActions" prefWidth="117.0" text="Actions" />
+                                         </columns>
+                                         <columnResizePolicy>
+                                             <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                         </columnResizePolicy>
+                                         <placeholder>
+                                             <Label text="No employees found." />
+                                         </placeholder>
+                                     </TableView>
+                                     <HBox alignment="CENTER_RIGHT" spacing="8" styleClass="table-footer">
+                                         <Label fx:id="lblRecordCount" maxWidth="1.7976931348623157E308" styleClass="record-count" text="4 records | Page 1 of 1" HBox.hgrow="ALWAYS" />
+                                         <Button fx:id="btnPrevious" onAction="#previousOnAction" styleClass="pagination-button" text="Previous">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </Button>
+                                         <Button fx:id="btnNext" onAction="#nextOnAction" prefWidth="92.0" styleClass="pagination-button" text="Next">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </Button>
+                                     </HBox>
+                                 </VBox>
+                           </children>
+                        </StackPane>
+                     </content>
+                </Tab>
+                <Tab text=" Departments " />
+                  <Tab text=" Attendance ">
+                     <content>
+                        <StackPane prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                              <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="16">
+                                 <children>
+                                    <HBox alignment="CENTER_RIGHT" spacing="10">
+                                       <children>
+                                          <Button fx:id="btnManualCorrection" onAction="#manualCorrectionOnAction" styleClass="primary-button-user" text="Manual Correction" />
+                                       </children>
+                                    </HBox>
+                                    <GridPane hgap="16" maxWidth="1.7976931348623157E308" vgap="16">
+                                       <columnConstraints>
+                                          <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                          <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                          <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                          <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                       </columnConstraints>
+                                       <children>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="4" styleClass="stat-card" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                             <children>
+                                                <Label styleClass="stat-label" text="Present" />
+                                                <Label styleClass="stat-value" text="10" />
+                                             </children>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="4" styleClass="stat-card" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                             <children>
+                                                <Label styleClass="stat-label" text="Late" />
+                                                <Label styleClass="stat-value" text="1" />
+                                             </children>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="4" styleClass="stat-card" GridPane.columnIndex="2" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                             <children>
+                                                <Label styleClass="stat-label" text="Approved Leave" />
+                                                <Label styleClass="stat-value" text="1" />
+                                             </children>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="4" styleClass="stat-card" GridPane.columnIndex="3" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                             <children>
+                                                <Label styleClass="stat-label" text="Missing Check-Out" />
+                                                <Label styleClass="stat-value" text="1" />
+                                             </children>
+                                          </VBox>
+                                       </children>
+                                       <rowConstraints>
+                                          <RowConstraints />
+                                       </rowConstraints>
+                                    </GridPane>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="0" styleClass="content-card" VBox.vgrow="ALWAYS">
+                                       <children>
+                                          <HBox alignment="CENTER_LEFT" spacing="10" styleClass="filter-row">
+                                             <children>
+                                                <Label styleClass="panel-title" text="Today's Attendance" wrapText="true" HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnRecordCheckInOut" onAction="#recordCheckInOutOnAction" styleClass="secondary-button" text="Record Check-In / Out" />
+                                                <Button fx:id="btnFingerprintEnrolment" onAction="#fingerprintEnrolmentOnAction" styleClass="secondary-button" text="Fingerprint Enrolment" />
+                                             </children>
+                                          </HBox>
+                                          <TableView fx:id="tblAttendance" minHeight="260" prefHeight="260" styleClass="accounts-table" VBox.vgrow="ALWAYS">
+                                             <columns>
+                                                <TableColumn fx:id="colAttendanceE" text="Employee" />
+                                                <TableColumn fx:id="colAttendanceIn" text="Check-In" />
+                                                <TableColumn fx:id="colAttendanceOut" text="Check-Out" />
+                                                <TableColumn fx:id="colAttendanceH" text="Working Hours" />
+                                                <TableColumn fx:id="colAttendanceS" text="Status" />
+                                                <TableColumn fx:id="colAttendanceActions" prefWidth="200" text="Actions" />
+                                             </columns>
+                                             <columnResizePolicy>
+                                                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                             </columnResizePolicy>
+                                             <placeholder>
+                                                <Label text="No records found." />
+                                             </placeholder>
+                                          </TableView>
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </StackPane>
+                     </content></Tab>
+                  <Tab text="Fingerprint ">
+                     <content>
+                        <StackPane prefHeight="150.0" prefWidth="200.0" />
+                     </content>
+                  </Tab>
+                  <Tab text="Leave Requests" />
+                  <Tab text="Payroll" />
+                  <Tab text="Performance">
+                     <content>
+                        <StackPane alignment="TOP_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+                           <children>
+                              <BorderPane styleClass="user-accounts-root">
+                                 <top>
+                                    <VBox spacing="12" styleClass="page-header">
+                                       <children>
+                                          <HBox alignment="CENTER_LEFT" spacing="12">
+                                             <children>
+                                                <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+                                                   <children>
+                                                      <Label prefHeight="27.0" prefWidth="363.0" styleClass="page-subtitle" text="Tasks, deadlines and assigned campaigns." wrapText="true" />
+                                                   </children>
+                                                   <padding>
+                                                      <Insets bottom="20.0" right="20.0" />
+                                                   </padding>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                    </VBox>
+                                 </top>
+                                 <center>
+                                    <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll">
+                                       <content>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="16" styleClass="page-body">
+                                             <children>
+                                                <GridPane hgap="16" maxWidth="1.7976931348623157E308" vgap="16">
+                                                   <columnConstraints>
+                                                      <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                                      <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                                   </columnConstraints>
+                                                   <children>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="12" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                                         <children>
+                                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                               <children>
+                                                                  <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                                     <children>
+                                                                        <Label styleClass="panel-title" text="Tasks Completed" wrapText="true" />
+                                                                        <Label styleClass="panel-subtitle" text="Apr - Sep 2026 | Illustrative agency data" wrapText="true" />
+                                                                     </children>
+                                                                  </VBox>
+                                                               </children>
+                                                            </HBox>
+                                                            <BarChart fx:id="chartTasks" minHeight="250" prefHeight="250" styleClass="nexora-chart">
+                                                               <xAxis>
+                                                                  <CategoryAxis />
+                                                               </xAxis>
+                                                               <yAxis>
+                                                                  <NumberAxis />
+                                                               </yAxis>
+                                                            </BarChart>
+                                                         </children>
+                                                         <styleClass>
+                                                            <String fx:value="form-card" />
+                                                            <String fx:value="content-card" />
+                                                         </styleClass>
+                                                         <GridPane.margin>
+                                                            <Insets right="20.0" />
+                                                         </GridPane.margin>
+                                                      </VBox>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="12" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                                         <children>
+                                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                               <children>
+                                                                  <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                                     <children>
+                                                                        <Label styleClass="panel-title" text="On-Time Completion" wrapText="true" />
+                                                                        <Label styleClass="panel-subtitle" text="Apr - Sep 2026 | Illustrative agency data" wrapText="true" />
+                                                                     </children>
+                                                                  </VBox>
+                                                               </children>
+                                                            </HBox>
+                                                            <LineChart fx:id="chartOnTime" minHeight="250" prefHeight="250" styleClass="nexora-chart">
+                                                               <xAxis>
+                                                                  <CategoryAxis />
+                                                               </xAxis>
+                                                               <yAxis>
+                                                                  <NumberAxis />
+                                                               </yAxis>
+                                                            </LineChart>
+                                                         </children>
+                                                         <styleClass>
+                                                            <String fx:value="content-card" />
+                                                            <String fx:value="form-card" />
+                                                         </styleClass>
+                                                      </VBox>
+                                                   </children>
+                                                   <rowConstraints>
+                                                      <RowConstraints />
+                                                   </rowConstraints>
+                                                </GridPane>
+                                                <VBox maxWidth="1.7976931348623157E308" spacing="12">
+                                                   <children>
+                                                      <HBox alignment="CENTER_LEFT" spacing="10">
+                                                         <children>
+                                                            <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                               <children>
+                                                                  <Label styleClass="panel-title" text="Assigned campaigns and work" wrapText="true" />
+                                                               </children>
+                                                            </VBox>
+                                                         </children>
+                                                      </HBox>
+                                                      <TableView fx:id="tblWork" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="170" prefHeight="341.0" prefWidth="902.0" styleClass="accounts-table" VBox.vgrow="ALWAYS">
+                                                         <columns>
+                                                            <TableColumn fx:id="colWorkC" text="Campaign" />
+                                                            <TableColumn fx:id="colWorkT" text="Tasks" />
+                                                            <TableColumn fx:id="colWorkD" text="Completed" />
+                                                            <TableColumn fx:id="colWorkO" text="On Time" />
+                                                            <TableColumn fx:id="colWorkM" text="Manager" />
+                                                         </columns>
+                                                         <columnResizePolicy>
+                                                            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                                         </columnResizePolicy>
+                                                         <placeholder>
+                                                            <Label text="No records found." />
+                                                         </placeholder>
+                                                      </TableView>
+                                                   </children>
+                                                   <VBox.margin>
+                                                      <Insets top="20.0" />
+                                                   </VBox.margin>
+                                                   <styleClass>
+                                                      <String fx:value="form-card" />
+                                                      <String fx:value="content-card" />
+                                                   </styleClass>
+                                                </VBox>
+                                             </children>
+                                          </VBox>
+                                       </content>
+                                       <BorderPane.margin>
+                                          <Insets />
+                                       </BorderPane.margin>
+                                    </ScrollPane>
+                                 </center>
+                              </BorderPane>
+                           </children>
+                           <padding>
+                              <Insets top="10.0" />
+                           </padding>
+                        </StackPane>
+                     </content></Tab>
+              </tabs>
+            </TabPane>
+            </VBox>
+        </top>
+    </BorderPane>
+</StackPane>
