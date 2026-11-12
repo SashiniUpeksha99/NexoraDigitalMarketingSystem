@@ -26,13 +26,11 @@ import java.util.List;
 import java.util.ResourceBundle;
 
 public class EmployeeContainerController implements Initializable {
-//    @FXML
-//    void addEmployeeOnAction(ActionEvent event) throws IOException {
-//        Parent root = FXMLLoader.load(getClass().getResource("/view/AddEmployeeForm.fxml"));
-//        StackPane container = (StackPane) btnAdd.getScene().lookup("#AdminDashBoardLoder");
-//        container.getChildren().setAll(root);
-//
-//    }
+    public static int startTab = 0;
+
+    @FXML
+    private TabPane tabEmployeeModule;
+
     @FXML
     private Button btnAdd;
 
@@ -114,8 +112,60 @@ public class EmployeeContainerController implements Initializable {
     @FXML
     private TextField txtSearch;
 
+
+    // Leave Request Tab
+    @FXML
+    private Button btnAddLeaveRequest;
+
+    @FXML
+    private Button btnExportLeaveRequest;
+
+    @FXML
+    private Button btnFiltersLeaveRequest;
+
+    @FXML
+    private Button btnPreviousLeaveRequest;
+
+    @FXML
+    private ComboBox<?> cmbStatusLeaveRequest;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsActions;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsDays;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsEmployee;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsId;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsStart;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsStatus;
+
+    @FXML
+    private TableColumn<?, ?> colLeaveRequestsType;
+
+    @FXML
+    private Label lblRecordCountLeaveRequest;
+
+    @FXML
+    private TableView<?> tblLeaveRequests;
+
+    @FXML
+    private TextField txtSearchLeaveRequest;
+
+
+
     @Override
     public void initialize(URL location, ResourceBundle resources) {
+
+        tabEmployeeModule.getSelectionModel().select(startTab);
+        startTab = 0;
 
         colEmployeesId.setCellValueFactory(new PropertyValueFactory<>("employeeId"));
         colEmployeesName.setCellValueFactory(new PropertyValueFactory<>("employeeFullName"));
@@ -326,4 +376,60 @@ public class EmployeeContainerController implements Initializable {
             }
         });
     }
+
+
+    // Leave Request Tab
+    @FXML
+    void LeaveRequestExportOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ExportPrint.fxml"));
+        Parent root = loader.load();
+        Stage stage = new Stage();
+        Scene scene = new Scene(root);
+
+        scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+        // scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+
+        stage.setScene(scene);
+        //stage.initStyle(StageStyle.UNDECORATED);
+        stage.initModality(Modality.APPLICATION_MODAL);
+        stage.setResizable(false);
+        stage.showAndWait();
+    }
+
+    @FXML
+    void addLeaveRequestOnAction(ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/view/AddLeaveRequestForm.fxml"));
+        StackPane container = (StackPane) btnAdd.getScene().lookup("#AdminDashBoardLoder");
+        container.getChildren().setAll(root);
+    }
+
+    @FXML
+    void leaveRequestFiltersOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/FilterRecords.fxml"));
+        Parent root = loader.load();
+        Stage stage = new Stage();
+        Scene scene = new Scene(root);
+
+        scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+        // scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
+
+        stage.setScene(scene);
+        //stage.initStyle(StageStyle.UNDECORATED);
+        stage.initModality(Modality.APPLICATION_MODAL);
+        stage.setResizable(false);
+        stage.showAndWait();
+    }
+
+    @FXML
+    void leaveRequestPreviousOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void leaveRequestNextOnAction(ActionEvent event) {
+
+    }
+
 }

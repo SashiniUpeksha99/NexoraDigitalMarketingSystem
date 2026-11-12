@@ -66,9 +66,7 @@ public class AuditTrailController implements Initializable {
 
         // Base CSS
         scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
-        // Default Light Theme
         scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
-        // Dark Theme (when needed)
         // scene.getStylesheets().add(getClass().getResource("/css/darkTheme.css").toExternalForm());
 
         stage.setScene(scene);
