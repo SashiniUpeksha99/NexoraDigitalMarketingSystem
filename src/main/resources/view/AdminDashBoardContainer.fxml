@@ -63,15 +63,7 @@
                                     <FontIcon iconLiteral="fas-users" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Leads">
-                                 <cursor>
-                                    <Cursor fx:constant="HAND" />
-                                 </cursor>
-                                 <graphic>
-                                    <FontIcon iconLiteral="fas-user-plus" iconSize="16" />
-                                 </graphic>
-                              </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Services &amp; Packages">
+                              <Button mnemonicParsing="false" onAction="#servicesPackagesSubscriptionsContainerOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Services &amp; Packages">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>

@@ -1405,16 +1405,6 @@ public class EmployeeContainerController implements Initializable {
         lblRecordCountLeaveRequest.setText(obList.size() + " records | Page 1 of 1");
     }
 
-//    private void openPage(Button source, String fxml) {
-//        try {
-//            Parent root = FXMLLoader.load(getClass().getResource("/view/" + fxml + ".fxml"));
-//            StackPane container = (StackPane) source.getScene().lookup("#AdminDashBoardLoder");
-//            container.getChildren().setAll(root);
-//        } catch (IOException e) {
-//            throw new RuntimeException(e);
-//        }
-//    }
-
     private void addLeaveRequestActionButtons() {
         colLeaveRequestsActions.setMinWidth(240);
         colLeaveRequestsActions.setPrefWidth(240);

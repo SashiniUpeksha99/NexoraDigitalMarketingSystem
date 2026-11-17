@@ -80,6 +80,13 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
+    void servicesPackagesSubscriptionsContainerOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ServicePackageSubscriptionContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
     void NotificationContainerOnAction(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/NotificationContainer.fxml"));
         Parent form = loader.load();
