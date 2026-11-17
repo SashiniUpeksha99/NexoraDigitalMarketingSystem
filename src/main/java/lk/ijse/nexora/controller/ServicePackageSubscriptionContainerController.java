@@ -17,6 +17,7 @@ import javafx.stage.Modality;
 import javafx.stage.Stage;
 import lk.ijse.nexora.model.tbl.PackageTbl;
 import lk.ijse.nexora.model.tbl.ServiceTbl;
+import lk.ijse.nexora.model.tbl.SubscriptionTbl;
 
 import java.io.IOException;
 import java.net.URL;
@@ -441,27 +442,31 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     private ComboBox<?> cmbStatusSubscription;
     @FXML
-    private TableColumn<?, ?> colSubscriptionActions;
+    private TableColumn<SubscriptionTbl,Void> colSubscriptionsActions;
     @FXML
-    private TableColumn<?, ?> colSubscriptionCycle;
+    private TableColumn<?, ?> colSubscriptionsFee;
     @FXML
-    private TableColumn<?, ?> colSubscriptionFee;
+    private TableColumn<?, ?> colSubscriptionsId;
     @FXML
-    private TableColumn<?, ?> colSubscriptionId;
+    private TableColumn<?, ?> colSubscriptionsPackage;
     @FXML
-    private TableColumn<?, ?> colSubscriptionPackage;
+    private TableColumn<?, ?> colSubscriptionsStatus;
     @FXML
-    private TableColumn<?, ?> colSubscriptionStatus;
+    private TableColumn<?, ?> colSubscriptionsClient;
     @FXML
-    private TableColumn<?, ?> colSubscriptionUpdated;
+    private TableColumn<?, ?> colSubscriptionsNext;
+    @FXML
+    private TableView<SubscriptionTbl> tblSubscriptions;
     @FXML
     private Label lblRecordCountSubscription;
     @FXML
     private TextField txtSearchSubscription;
 
     @FXML
-    void addSubscriptionOnAction(ActionEvent event) {
-
+    void addSubscriptionOnAction(ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/view/AddSubscription.fxml"));
+        StackPane container = (StackPane) btnAddSubscription.getScene().lookup("#AdminDashBoardLoder");
+        container.getChildren().setAll(root);
     }
     @FXML
     void exportSubscriptionOnAction(ActionEvent event) throws IOException {
@@ -505,6 +510,116 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     void previousSubscriptionOnAction(ActionEvent event) {
 
+    }
+
+    private void addSubscriptionActionButtons() {
+        colSubscriptionsActions.setMinWidth(240);
+        colSubscriptionsActions.setPrefWidth(240);
+
+        colSubscriptionsActions.setCellFactory(column -> new TableCell<SubscriptionTbl, Void>() {
+
+            private final Button btnView = new Button("View");
+            private final Button btnEdit = new Button("Edit");
+            private final Button btnDelete = new Button("Delete");
+
+            private final HBox pane = new HBox(5);
+
+            {
+                pane.setAlignment(Pos.CENTER);
+                pane.getChildren().addAll(btnView, btnEdit, btnDelete);
+
+                btnView.setOnAction(event -> {
+                    SubscriptionTbl subscriptionTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/SubscriptionDetailsOverview.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnView.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
+                });
+
+                btnEdit.setOnAction(event -> {
+                    SubscriptionTbl subscriptionTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/EditSubscription.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnEdit.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
+                });
+
+                btnDelete.setOnAction(event -> {
+                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DeleteSubscriptionPopUp.fxml"));
+                    Parent root = null;
+
+                    try {
+                        root = loader.load();
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    Stage stage = new Stage();
+                    Scene scene = new Scene(root);
+
+                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+
+                    stage.setScene(scene);
+                    stage.initModality(Modality.APPLICATION_MODAL);
+                    stage.setResizable(false);
+                    stage.showAndWait();
+                });
+            }
+
+            @Override
+            protected void updateItem(Void item, boolean empty) {
+                super.updateItem(item, empty);
+                setGraphic(empty ? null : pane);
+            }
+        });
+    }
+
+    private List<SubscriptionTbl> getAllSubscriptions() {
+
+        List<SubscriptionTbl> list = new ArrayList<>();
+
+        list.add(new SubscriptionTbl(1,"Aura Ceylon","Monthly",2399.00, Date.valueOf("2026-09-27"),true));
+
+        // Database version - use it when the table exists (change the column names to yours):
+        // try {
+        //     Connection conn = DBConnection.getInstance().getConnection();
+        //     Statement stmt = conn.createStatement();
+        //     ResultSet result = stmt.executeQuery("SELECT * FROM leave_request");
+        //     while (result.next()) {
+        //         list.add(new LeaveRequestTbl(
+        //                 result.getString("leave_id"),
+        //                 result.getString("employee_name"),
+        //                 result.getString("leave_type"),
+        //                 result.getInt("days"),
+        //                 result.getString("start_date"),
+        //                 result.getString("status")));
+        //     }
+        //     stmt.close();
+        // } catch (SQLException e) {
+        //     e.printStackTrace();
+        // }
+        return list;
+    }
+
+    private void loadSubscriptionTable() {
+        ObservableList<SubscriptionTbl> obList = FXCollections.observableArrayList(getAllSubscriptions());
+        tblSubscriptions.setItems(obList);
+        lblRecordCountSubscription.setText(obList.size() + " records | Page 1 of 1");
     }
 
 
@@ -627,6 +742,14 @@ public class ServicePackageSubscriptionContainerController implements Initializa
         addPackageActionButtons();
 
         // Subscription table
+        colSubscriptionsId.setCellValueFactory(new PropertyValueFactory<>("subscriptionId"));
+        colSubscriptionsClient.setCellValueFactory(new PropertyValueFactory<>("clientName"));
+        colSubscriptionsPackage.setCellValueFactory(new PropertyValueFactory<>("packageName"));
+        colSubscriptionsFee.setCellValueFactory(new PropertyValueFactory<>("agencyFee"));
+        colSubscriptionsNext.setCellValueFactory(new PropertyValueFactory<>("nextInvoiceDate"));
+        colSubscriptionsStatus.setCellValueFactory(new PropertyValueFactory<>("status"));
+        loadSubscriptionTable();
+        addSubscriptionActionButtons();
 
         // Service Request table
     }
