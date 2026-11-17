@@ -15,6 +15,7 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.StackPane;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
+import lk.ijse.nexora.model.tbl.PackageTbl;
 import lk.ijse.nexora.model.tbl.ServiceTbl;
 
 import java.io.IOException;
@@ -195,7 +196,7 @@ public class ServicePackageSubscriptionContainerController implements Initializa
         });
     }
 
-    public List<ServiceTbl> getAllServices() {
+    private List<ServiceTbl> getAllServices() {
 
         List<ServiceTbl> list = new ArrayList<>();
 
@@ -244,7 +245,7 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     private ComboBox<?> cmbStatusPackages;
     @FXML
-    private TableColumn<?, ?> colPackagesActions;
+    private TableColumn<PackageTbl,Void> colPackagesActions;
     @FXML
     private TableColumn<?, ?> colPackagesCycle;
     @FXML
@@ -258,13 +259,17 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     private TableColumn<?, ?> colPackagesUpdated;
     @FXML
+    private TableView<PackageTbl> tblPackages;
+    @FXML
     private Label lblRecordCountPackages;
     @FXML
     private TextField txtSearchPackages;
 
     @FXML
-    void addPackagesOnAction(ActionEvent event) {
-
+    void addPackagesOnAction(ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/view/AddPackageForm.fxml"));
+        StackPane container = (StackPane) btnAddServices.getScene().lookup("#AdminDashBoardLoder");
+        container.getChildren().setAll(root);
     }
     @FXML
     void exportPackagesOnAction(ActionEvent event) throws IOException {
@@ -308,6 +313,116 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     void previousPackagesOnAction(ActionEvent event) {
 
+    }
+
+    private void addPackageActionButtons() {
+        colPackagesActions.setMinWidth(240);
+        colPackagesActions.setPrefWidth(240);
+
+        colPackagesActions.setCellFactory(column -> new TableCell<PackageTbl, Void>() {
+
+            private final Button btnView = new Button("View");
+            private final Button btnEdit = new Button("Edit");
+            private final Button btnDelete = new Button("Delete");
+
+            private final HBox pane = new HBox(5);
+
+            {
+                pane.setAlignment(Pos.CENTER);
+                pane.getChildren().addAll(btnView, btnEdit, btnDelete);
+
+                btnView.setOnAction(event -> {
+                    PackageTbl packageTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/PackageDetailsOverview.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnView.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
+                });
+
+                btnEdit.setOnAction(event -> {
+                    PackageTbl packageTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/EditPackageForm.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnEdit.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
+                });
+
+                btnDelete.setOnAction(event -> {
+                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DeletePackagePopUp.fxml"));
+                    Parent root = null;
+
+                    try {
+                        root = loader.load();
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    Stage stage = new Stage();
+                    Scene scene = new Scene(root);
+
+                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+
+                    stage.setScene(scene);
+                    stage.initModality(Modality.APPLICATION_MODAL);
+                    stage.setResizable(false);
+                    stage.showAndWait();
+                });
+            }
+
+            @Override
+            protected void updateItem(Void item, boolean empty) {
+                super.updateItem(item, empty);
+                setGraphic(empty ? null : pane);
+            }
+        });
+    }
+
+    private List<PackageTbl> getAllPackages() {
+
+        List<PackageTbl> list = new ArrayList<>();
+
+        list.add(new PackageTbl(1,"Social Media Marketing","Monthly",2399.00, Date.valueOf("2026-09-27"),true));
+
+        // Database version - use it when the table exists (change the column names to yours):
+        // try {
+        //     Connection conn = DBConnection.getInstance().getConnection();
+        //     Statement stmt = conn.createStatement();
+        //     ResultSet result = stmt.executeQuery("SELECT * FROM leave_request");
+        //     while (result.next()) {
+        //         list.add(new LeaveRequestTbl(
+        //                 result.getString("leave_id"),
+        //                 result.getString("employee_name"),
+        //                 result.getString("leave_type"),
+        //                 result.getInt("days"),
+        //                 result.getString("start_date"),
+        //                 result.getString("status")));
+        //     }
+        //     stmt.close();
+        // } catch (SQLException e) {
+        //     e.printStackTrace();
+        // }
+        return list;
+    }
+
+    private void loadPackagesTable() {
+        ObservableList<PackageTbl> obList = FXCollections.observableArrayList(getAllPackages());
+        tblPackages.setItems(obList);
+        lblRecordCountServices.setText(obList.size() + " records | Page 1 of 1");
     }
 
     // Subscriptions Tab
@@ -502,6 +617,14 @@ public class ServicePackageSubscriptionContainerController implements Initializa
         addServiceActionButtons();
 
         // Packages table
+        colPackagesId.setCellValueFactory(new PropertyValueFactory<>("packageId"));
+        colPackagesPackage.setCellValueFactory(new PropertyValueFactory<>("packageName"));
+        colPackagesCycle.setCellValueFactory(new PropertyValueFactory<>("billingCycle"));
+        colPackagesFee.setCellValueFactory(new PropertyValueFactory<>("agencyFee"));
+        colPackagesUpdated.setCellValueFactory(new PropertyValueFactory<>("updateDate"));
+        colPackagesStatus.setCellValueFactory(new PropertyValueFactory<>("status"));
+        loadPackagesTable();
+        addPackageActionButtons();
 
         // Subscription table
 
