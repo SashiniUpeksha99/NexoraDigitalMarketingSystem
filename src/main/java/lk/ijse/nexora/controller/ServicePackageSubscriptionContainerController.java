@@ -16,6 +16,7 @@ import javafx.scene.layout.StackPane;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
 import lk.ijse.nexora.model.tbl.PackageTbl;
+import lk.ijse.nexora.model.tbl.RequestTbl;
 import lk.ijse.nexora.model.tbl.ServiceTbl;
 import lk.ijse.nexora.model.tbl.SubscriptionTbl;
 
@@ -641,7 +642,7 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     private ComboBox<?> cmbStatusServiceRequest;
     @FXML
-    private TableColumn<?, ?> colRequestsActions;
+    private TableColumn<RequestTbl,Void> colRequestsActions;
 
     @FXML
     private TableColumn<?, ?> colRequestsClient;
@@ -658,7 +659,7 @@ public class ServicePackageSubscriptionContainerController implements Initializa
     @FXML
     private TableColumn<?, ?> colRequestsStatus;
     @FXML
-    private TableView<?> tblRequests;
+    private TableView<RequestTbl> tblRequests;
     @FXML
     private Label lblRecordCountServiceRequest;
     @FXML
@@ -716,6 +717,116 @@ public class ServicePackageSubscriptionContainerController implements Initializa
 
     }
 
+    private void addRequestOnActionButtons() {
+        colRequestsActions.setMinWidth(240);
+        colRequestsActions.setPrefWidth(240);
+
+        colRequestsActions.setCellFactory(column -> new TableCell<RequestTbl, Void>() {
+
+            private final Button btnView = new Button("View");
+            private final Button btnEdit = new Button("Edit");
+            private final Button btnDelete = new Button("Delete");
+
+            private final HBox pane = new HBox(5);
+
+            {
+                pane.setAlignment(Pos.CENTER);
+                pane.getChildren().addAll(btnView, btnEdit, btnDelete);
+
+                btnView.setOnAction(event -> {
+//                    RequestTbl requestTbl = getTableView().getItems().get(getIndex());
+//                    Parent root = null;
+//
+//                    try {
+//                        root = FXMLLoader.load(getClass().getResource("/view/SubscriptionDetailsOverview.fxml"));
+//
+//                    } catch (IOException e) {
+//                        throw new RuntimeException(e);
+//                    }
+//
+//                    StackPane container = (StackPane) btnView.getScene().lookup("#AdminDashBoardLoder");
+//                    container.getChildren().setAll(root);
+                });
+
+                btnEdit.setOnAction(event -> {
+//                    RequestTbl requestTbl = getTableView().getItems().get(getIndex());
+//                    Parent root = null;
+//
+//                    try {
+//                        root = FXMLLoader.load(getClass().getResource("/view/EditSubscription.fxml"));
+//
+//                    } catch (IOException e) {
+//                        throw new RuntimeException(e);
+//                    }
+//
+//                    StackPane container = (StackPane) btnEdit.getScene().lookup("#AdminDashBoardLoder");
+//                    container.getChildren().setAll(root);
+                });
+
+                btnDelete.setOnAction(event -> {
+//                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DeleteSubscriptionPopUp.fxml"));
+//                    Parent root = null;
+//
+//                    try {
+//                        root = loader.load();
+//                    } catch (IOException e) {
+//                        throw new RuntimeException(e);
+//                    }
+//
+//                    Stage stage = new Stage();
+//                    Scene scene = new Scene(root);
+//
+//                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+//                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+//
+//                    stage.setScene(scene);
+//                    stage.initModality(Modality.APPLICATION_MODAL);
+//                    stage.setResizable(false);
+//                    stage.showAndWait();
+                });
+            }
+
+            @Override
+            protected void updateItem(Void item, boolean empty) {
+                super.updateItem(item, empty);
+                setGraphic(empty ? null : pane);
+            }
+        });
+    }
+
+    private List<RequestTbl> getAllRequests() {
+
+        List<RequestTbl> list = new ArrayList<>();
+
+        list.add(new RequestTbl(1,"Aura Ceylon","Growth Social", Date.valueOf("2026-09-27"),String.valueOf(true)));
+
+        // Database version - use it when the table exists (change the column names to yours):
+        // try {
+        //     Connection conn = DBConnection.getInstance().getConnection();
+        //     Statement stmt = conn.createStatement();
+        //     ResultSet result = stmt.executeQuery("SELECT * FROM leave_request");
+        //     while (result.next()) {
+        //         list.add(new LeaveRequestTbl(
+        //                 result.getString("leave_id"),
+        //                 result.getString("employee_name"),
+        //                 result.getString("leave_type"),
+        //                 result.getInt("days"),
+        //                 result.getString("start_date"),
+        //                 result.getString("status")));
+        //     }
+        //     stmt.close();
+        // } catch (SQLException e) {
+        //     e.printStackTrace();
+        // }
+        return list;
+    }
+
+    private void loadRequestTable() {
+        ObservableList<RequestTbl> obList = FXCollections.observableArrayList(getAllRequests());
+        tblRequests.setItems(obList);
+        lblRecordCountServiceRequest.setText(obList.size() + " records | Page 1 of 1");
+    }
+
     @Override
     public void initialize(URL location, ResourceBundle resources) {
         tabServicePackageModuleModule.getSelectionModel().select(startTab);
@@ -752,6 +863,13 @@ public class ServicePackageSubscriptionContainerController implements Initializa
         addSubscriptionActionButtons();
 
         // Service Request table
+        colRequestsId.setCellValueFactory(new PropertyValueFactory<>("requestId"));
+        colRequestsClient.setCellValueFactory(new PropertyValueFactory<>("clientName"));
+        colRequestsService.setCellValueFactory(new PropertyValueFactory<>("serviceOrPackageName"));
+        colRequestsStart.setCellValueFactory(new PropertyValueFactory<>("requestStartDate"));
+        colRequestsStatus.setCellValueFactory(new PropertyValueFactory<>("status"));
+        loadRequestTable();
+        addRequestOnActionButtons();
     }
 
 }

@@ -395,16 +395,7 @@
                                  <children>
                                     <HBox alignment="CENTER_RIGHT" spacing="10">
                                        <children>
-                                          <VBox spacing="2" HBox.hgrow="ALWAYS">
-                                             <children>
-                                                <Label styleClass="field-label" text="Requests Awaiting An Agency Response" wrapText="true" />
-                                                <Label styleClass="page-subtitle" text="Review client briefs and agree the scope before preparing a quotation." wrapText="true">
-                                                   <VBox.margin>
-                                                      <Insets left="10.0" />
-                                                   </VBox.margin>
-                                                </Label>
-                                             </children>
-                                          </VBox>
+                                          <VBox spacing="2" HBox.hgrow="ALWAYS" />
                                           <Button fx:id="btnAddServiceRequest" onAction="#addServiceRequestOnAction" styleClass="primary-button-user" text="+ Add Request" />
                                           <Button fx:id="btnAddQuotation" layoutX="837.0" layoutY="10.0" onAction="#addQuotationOnAction" styleClass="primary-button-user" text="+ Prepare Quotation" />
                                        </children>

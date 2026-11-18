@@ -47,7 +47,7 @@
                      <children>
                         <VBox alignment="CENTER" maxWidth="513.0" prefHeight="839.0" prefWidth="513.0" styleClass="sidebar-nav">
                            <children>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="DashBoard">
+                              <Button mnemonicParsing="false" onAction="#adminAgencyOverviewOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="DashBoard">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -71,7 +71,7 @@
                                     <FontIcon iconLiteral="fas-box-open" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Quotations">
+                              <Button mnemonicParsing="false" onAction="#quotationsOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Quotations">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -79,7 +79,7 @@
                                     <FontIcon iconLiteral="fas-file-invoice" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Campaigns">
+                              <Button mnemonicParsing="false" onAction="#campaignsOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Campaigns">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -87,7 +87,7 @@
                                     <FontIcon iconLiteral="fas-bullhorn" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Social Media">
+                              <Button mnemonicParsing="false" onAction="#socialMediaOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Social Media">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -95,7 +95,7 @@
                                     <FontIcon iconLiteral="fas-share-alt" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Content Calendar">
+                              <Button mnemonicParsing="false" onAction="#contentCalendarOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Content Calendar">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -103,7 +103,7 @@
                                     <FontIcon iconLiteral="fas-calendar-alt" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Content &amp; Approvals">
+                              <Button mnemonicParsing="false" onAction="#contentAndApprovalsOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Content &amp; Approvals">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -111,7 +111,7 @@
                                     <FontIcon iconLiteral="fas-check-circle" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Graphic Design">
+                              <Button mnemonicParsing="false" onAction="#graphicDesignOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Graphic Design">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -119,7 +119,7 @@
                                     <FontIcon iconLiteral="fas-palette" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Projects &amp; Tasks">
+                              <Button mnemonicParsing="false" onAction="#projectTasksOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Projects &amp; Tasks">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -135,7 +135,7 @@
                                     <FontIcon iconLiteral="fas-user-tie" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="KPI &amp; Analytics">
+                              <Button mnemonicParsing="false" onAction="#kpiAnalyticsOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="KPI &amp; Analytics">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -143,7 +143,7 @@
                                     <FontIcon iconLiteral="fas-chart-line" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Budget &amp; ROI">
+                              <Button mnemonicParsing="false" onAction="#budgetRoiOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Budget &amp; ROI">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -151,7 +151,7 @@
                                     <FontIcon iconLiteral="fas-chart-pie" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Invoices &amp; Payments">
+                              <Button mnemonicParsing="false" onAction="#invoicePaymentOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Invoices &amp; Payments">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>
@@ -159,7 +159,7 @@
                                     <FontIcon iconLiteral="fas-file-invoice-dollar" iconSize="16" />
                                  </graphic>
                               </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Reports">
+                              <Button mnemonicParsing="false" onAction="#reportsOnAction" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Reports">
                                  <cursor>
                                     <Cursor fx:constant="HAND" />
                                  </cursor>

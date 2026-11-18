@@ -59,6 +59,13 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
+    void adminAgencyOverviewOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/AdminAgencyOverview.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
+    }
+
+    @FXML
     void userAccessOnAction(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/UserAccountsContainer.fxml"));
         Parent form = loader.load();
@@ -130,6 +137,61 @@ public class AdminDashBoardContainerController implements Initializable {
         stage.sizeToScene();         // login scene eke size ekata
         stage.centerOnScreen();      // screen eke mediyata
         stage.show();
+    }
+
+    @FXML
+    void budgetRoiOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void campaignsOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void contentAndApprovalsOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void contentCalendarOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void graphicDesignOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void invoicePaymentOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void kpiAnalyticsOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void projectTasksOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void quotationsOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void reportsOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void socialMediaOnAction(ActionEvent event) {
+
     }
 }
 
