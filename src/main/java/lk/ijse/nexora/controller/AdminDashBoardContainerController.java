@@ -185,8 +185,10 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
-    void reportsOnAction(ActionEvent event) {
-
+    void reportsOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ReportContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
     }
 
     @FXML
