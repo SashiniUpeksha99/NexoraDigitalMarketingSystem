@@ -83,7 +83,6 @@ public class QuotationOverviewController implements Initializable {
 
     @FXML
     void reviewInternallyOnAction(ActionEvent event) {
-
         tabQuotation.getSelectionModel().select(2);
     }
 
