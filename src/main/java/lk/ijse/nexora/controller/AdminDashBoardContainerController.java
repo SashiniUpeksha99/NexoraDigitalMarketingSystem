@@ -145,8 +145,10 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
-    void campaignsOnAction(ActionEvent event) {
-
+    void campaignsOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/CampaignContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
     }
 
     @FXML
@@ -180,8 +182,10 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
-    void quotationsOnAction(ActionEvent event) {
-
+    void quotationsOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/QuotationContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
     }
 
     @FXML
