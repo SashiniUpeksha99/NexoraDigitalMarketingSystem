@@ -196,8 +196,10 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
-    void socialMediaOnAction(ActionEvent event) {
-
+    void socialMediaOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/SocialMediaContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
     }
 }
 
