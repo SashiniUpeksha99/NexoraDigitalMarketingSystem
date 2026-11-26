@@ -48,8 +48,10 @@ public class SocialMediaContainerController implements Initializable {
     private TableColumn<?, ?> colAccountHealthStatus;
 
     @FXML
-    void createPostOnAction(ActionEvent event) {
-
+    void createPostOnAction(ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/view/AddSocialPostForm.fxml"));
+        StackPane container = (StackPane) btnCreatePost.getScene().lookup("#AdminDashBoardLoder");
+        container.getChildren().setAll(root);
     }
 
     private void addAccountHealthActionButtons() {
@@ -330,8 +332,10 @@ public class SocialMediaContainerController implements Initializable {
     private TextField txtSearchPost;
 
     @FXML
-    void addPostOnAction(ActionEvent event) {
-
+    void addPostOnAction(ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/view/AddSocialPostForm.fxml"));
+        StackPane container = (StackPane) addBtnPost.getScene().lookup("#AdminDashBoardLoder");
+        container.getChildren().setAll(root);
     }
 
     @FXML
@@ -398,55 +402,55 @@ public class SocialMediaContainerController implements Initializable {
                 pane.getChildren().addAll(btnView, btnEdit, btnDelete);
 
                 btnView.setOnAction(event -> {
-//                    PayrollTbl payrollTbl = getTableView().getItems().get(getIndex());
-//                    Parent root = null;
-//
-//                    try {
-//                        root = FXMLLoader.load(getClass().getResource("/view/PayrollDetailsOverview.fxml"));
-//
-//                    } catch (IOException e) {
-//                        throw new RuntimeException(e);
-//                    }
-//
-//                    StackPane container = (StackPane) btnView.getScene().lookup("#AdminDashBoardLoder");
-//                    container.getChildren().setAll(root);
+                    PostTbl postTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/SocialMediaPostOverview.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnView.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
                 });
 
                 btnEdit.setOnAction(event -> {
-//                    PayrollTbl payrollTbl = getTableView().getItems().get(getIndex());
-//                    Parent root = null;
-//
-//                    try {
-//                        root = FXMLLoader.load(getClass().getResource("/view/EditPayrollForm.fxml"));
-//
-//                    } catch (IOException e) {
-//                        throw new RuntimeException(e);
-//                    }
-//
-//                    StackPane container = (StackPane) btnEdit.getScene().lookup("#AdminDashBoardLoder");
-//                    container.getChildren().setAll(root);
+                    PostTbl postTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/EditSocialPostForm.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnEdit.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
                 });
 
                 btnDelete.setOnAction(event -> {
-//                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DeletePayroll.fxml"));
-//                    Parent root = null;
-//
-//                    try {
-//                        root = loader.load();
-//                    } catch (IOException e) {
-//                        throw new RuntimeException(e);
-//                    }
-//
-//                    Stage stage = new Stage();
-//                    Scene scene = new Scene(root);
-//
-//                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
-//                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
-//
-//                    stage.setScene(scene);
-//                    stage.initModality(Modality.APPLICATION_MODAL);
-//                    stage.setResizable(false);
-//                    stage.showAndWait();
+                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DeletePostPopup.fxml"));
+                    Parent root = null;
+
+                    try {
+                        root = loader.load();
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    Stage stage = new Stage();
+                    Scene scene = new Scene(root);
+
+                    scene.getStylesheets().add(getClass().getResource("/css/base.css").toExternalForm());
+                    scene.getStylesheets().add(getClass().getResource("/css/lightTheme.css").toExternalForm());
+
+                    stage.setScene(scene);
+                    stage.initModality(Modality.APPLICATION_MODAL);
+                    stage.setResizable(false);
+                    stage.showAndWait();
                 });
             }
 
@@ -529,18 +533,18 @@ public class SocialMediaContainerController implements Initializable {
                 pane.getChildren().addAll(btnOpen);
 
                 btnOpen.setOnAction(event -> {
-//                    PayrollTbl payrollTbl = getTableView().getItems().get(getIndex());
-//                    Parent root = null;
-//
-//                    try {
-//                        root = FXMLLoader.load(getClass().getResource("/view/PayrollDetailsOverview.fxml"));
-//
-//                    } catch (IOException e) {
-//                        throw new RuntimeException(e);
-//                    }
-//
-//                    StackPane container = (StackPane) btnOpen.getScene().lookup("#AdminDashBoardLoder");
-//                    container.getChildren().setAll(root);
+                    PostTypesTbl postTypesTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/SocialMediaPostOverview.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnOpen.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
                 });
             }
 
@@ -624,18 +628,18 @@ public class SocialMediaContainerController implements Initializable {
                 pane.getChildren().addAll(btnOpen);
 
                 btnOpen.setOnAction(event -> {
-//                    PayrollTbl payrollTbl = getTableView().getItems().get(getIndex());
-//                    Parent root = null;
-//
-//                    try {
-//                        root = FXMLLoader.load(getClass().getResource("/view/PayrollDetailsOverview.fxml"));
-//
-//                    } catch (IOException e) {
-//                        throw new RuntimeException(e);
-//                    }
-//
-//                    StackPane container = (StackPane) btnOpen.getScene().lookup("#AdminDashBoardLoder");
-//                    container.getChildren().setAll(root);
+                    PostTypesTbl postTypesTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/SocialMediaPostOverview.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnOpen.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
                 });
             }
 
@@ -717,18 +721,18 @@ public class SocialMediaContainerController implements Initializable {
                 pane.getChildren().addAll(btnOpen);
 
                 btnOpen.setOnAction(event -> {
-//                    PayrollTbl payrollTbl = getTableView().getItems().get(getIndex());
-//                    Parent root = null;
-//
-//                    try {
-//                        root = FXMLLoader.load(getClass().getResource("/view/PayrollDetailsOverview.fxml"));
-//
-//                    } catch (IOException e) {
-//                        throw new RuntimeException(e);
-//                    }
-//
-//                    StackPane container = (StackPane) btnOpen.getScene().lookup("#AdminDashBoardLoder");
-//                    container.getChildren().setAll(root);
+                    PostTypesTbl postTypesTbl = getTableView().getItems().get(getIndex());
+                    Parent root = null;
+
+                    try {
+                        root = FXMLLoader.load(getClass().getResource("/view/SocialMediaPostOverview.fxml"));
+
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+
+                    StackPane container = (StackPane) btnOpen.getScene().lookup("#AdminDashBoardLoder");
+                    container.getChildren().setAll(root);
                 });
             }
 
