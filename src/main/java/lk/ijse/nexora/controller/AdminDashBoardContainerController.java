@@ -157,8 +157,10 @@ public class AdminDashBoardContainerController implements Initializable {
     }
 
     @FXML
-    void contentCalendarOnAction(ActionEvent event) {
-
+    void contentCalendarOnAction(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/ContentCalenderContainer.fxml"));
+        Parent form = loader.load();
+        AdminDashBoardLoder.getChildren().setAll(form);
     }
 
     @FXML
